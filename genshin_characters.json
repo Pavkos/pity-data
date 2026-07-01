@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "diluc",
+    "name": "Diluc",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "diluc ragnvindr",
+      "迪卢克",
+      "迪盧克",
+      "ディルック",
+      "딜럭",
+      "Дилюк"
+    ]
+  },
+  {
+    "id": "jean",
+    "name": "Jean",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "jean gunnhildr",
+      "琴",
+      "ジン",
+      "진",
+      "Джинн"
+    ]
+  },
+  {
+    "id": "qiqi",
+    "name": "Qiqi",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "七七",
+      "チーチー",
+      "치치",
+      "Ци Ци"
+    ]
+  },
+  {
+    "id": "mona",
+    "name": "Mona",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "mona megistus",
+      "莫娜",
+      "モナ",
+      "모나",
+      "Мона"
+    ]
+  },
+  {
+    "id": "keqing",
+    "name": "Keqing",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "刻晴",
+      "コクセイ",
+      "각청",
+      "Кэ Цин"
+    ]
+  },
+  {
+    "id": "tighnari",
+    "name": "Tighnari",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "提纳里",
+      "提納里",
+      "ティナリ",
+      "티나리",
+      "Тигнари"
+    ]
+  },
+  {
+    "id": "dehya",
+    "name": "Dehya",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "迪希雅",
+      "ディシア",
+      "데히야",
+      "Дэхья"
+    ]
+  },
+  {
+    "id": "venti",
+    "name": "Venti",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "温迪",
+      "溫迪",
+      "ウェンティ",
+      "벤티",
+      "Венти"
+    ]
+  },
+  {
+    "id": "klee",
+    "name": "Klee",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "可莉",
+      "クレー",
+      "클레",
+      "Кли"
+    ]
+  },
+  {
+    "id": "tartaglia",
+    "name": "Tartaglia",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "childe",
+      "ajax",
+      "达达利亚",
+      "達達利亞",
+      "タルタリヤ",
+      "타르탈리아",
+      "Тарталья"
+    ]
+  },
+  {
+    "id": "zhongli",
+    "name": "Zhongli",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "钟离",
+      "鍾離",
+      "ショウリ",
+      "종려",
+      "Чжун Ли"
+    ]
+  },
+  {
+    "id": "albedo",
+    "name": "Albedo",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "ganyu",
+    "name": "Ganyu",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "甘雨",
+      "カンウ",
+      "감우",
+      "Гань Юй"
+    ]
+  },
+  {
+    "id": "xiao",
+    "name": "Xiao",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "魈",
+      "ショウ",
+      "소",
+      "Сяо"
+    ]
+  },
+  {
+    "id": "hu_tao",
+    "name": "Hu Tao",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "hutao",
+      "胡桃",
+      "フータオ",
+      "호두",
+      "Ху Тао"
+    ]
+  },
+  {
+    "id": "eula",
+    "name": "Eula",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "优菈",
+      "優菈",
+      "エウルア",
+      "유라",
+      "Эола"
+    ]
+  },
+  {
+    "id": "kazuha",
+    "name": "Kaedehara Kazuha",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "kazuha",
+      "枫原万叶",
+      "楓原萬葉",
+      "楓原万葉",
+      "카에데하라 카즈하",
+      "Кадзуха"
+    ]
+  },
+  {
+    "id": "ayaka",
+    "name": "Kamisato Ayaka",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "ayaka",
+      "神里绫华",
+      "神里綾華",
+      "카미사토 아야카",
+      "Аяка"
+    ]
+  },
+  {
+    "id": "yoimiya",
+    "name": "Yoimiya",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "kokomi",
+    "name": "Sangonomiya Kokomi",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "kokomi"
+    ]
+  },
+  {
+    "id": "raiden_shogun",
+    "name": "Raiden Shogun",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "raiden",
+      "ei",
+      "雷电将军",
+      "雷電將軍",
+      "雷電将軍",
+      "라이덴 쇼군",
+      "Райдэн"
+    ]
+  },
+  {
+    "id": "aloy",
+    "name": "Aloy",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "arataki_itto",
+    "name": "Arataki Itto",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "itto"
+    ]
+  },
+  {
+    "id": "shenhe",
+    "name": "Shenhe",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "yae_miko",
+    "name": "Yae Miko",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "yae"
+    ]
+  },
+  {
+    "id": "yelan",
+    "name": "Yelan",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "夜兰",
+      "夜蘭",
+      "イェラン",
+      "야란",
+      "Е Лань"
+    ]
+  },
+  {
+    "id": "ayato",
+    "name": "Kamisato Ayato",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "ayato"
+    ]
+  },
+  {
+    "id": "cyno",
+    "name": "Cyno",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "nilou",
+    "name": "Nilou",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "nahida",
+    "name": "Nahida",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "lesser lord kusanali",
+      "纳西妲",
+      "納西妲",
+      "ナヒーダ",
+      "나히다",
+      "Нахида"
+    ]
+  },
+  {
+    "id": "wanderer",
+    "name": "Wanderer",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "scaramouche"
+    ]
+  },
+  {
+    "id": "alhaitham",
+    "name": "Alhaitham",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "raiden_baizhu",
+    "name": "Baizhu",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "lyney",
+    "name": "Lyney",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "neuvillette",
+    "name": "Neuvillette",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "那维莱特",
+      "那維萊特",
+      "ヌヴィレット",
+      "느비예트",
+      "Нёвиллет"
+    ]
+  },
+  {
+    "id": "wriothesley",
+    "name": "Wriothesley",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "furina",
+    "name": "Furina",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "focalors",
+      "芙宁娜",
+      "芙寧娜",
+      "フリーナ",
+      "푸리나",
+      "Фурина"
+    ]
+  },
+  {
+    "id": "navia",
+    "name": "Navia",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "xianyun",
+    "name": "Xianyun",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "cloud retainer"
+    ]
+  },
+  {
+    "id": "chiori",
+    "name": "Chiori",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "arlecchino",
+    "name": "Arlecchino",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "father",
+      "peruere"
+    ]
+  },
+  {
+    "id": "sigewinne",
+    "name": "Sigewinne",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "clorinde",
+    "name": "Clorinde",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "emilie",
+    "name": "Emilie",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "kinich",
+    "name": "Kinich",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "mualani",
+    "name": "Mualani",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "xilonen",
+    "name": "Xilonen",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "chasca",
+    "name": "Chasca",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "mavuika",
+    "name": "Mavuika",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "玛薇卡",
+      "瑪薇卡",
+      "マーヴィカ",
+      "마비카",
+      "Мавуика"
+    ]
+  },
+  {
+    "id": "citlali",
+    "name": "Citlali",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "varesa",
+    "name": "Varesa",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "amber",
+    "name": "Amber",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "kaeya",
+    "name": "Kaeya",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "lisa",
+    "name": "Lisa",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "barbara",
+    "name": "Barbara",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "razor",
+    "name": "Razor",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "xiangling",
+    "name": "Xiangling",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "beidou",
+    "name": "Beidou",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "xingqiu",
+    "name": "Xingqiu",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "ningguang",
+    "name": "Ningguang",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "fischl",
+    "name": "Fischl",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "bennett",
+    "name": "Bennett",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "noelle",
+    "name": "Noelle",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "chongyun",
+    "name": "Chongyun",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "sucrose",
+    "name": "Sucrose",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "diona",
+    "name": "Diona",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "sayu",
+    "name": "Sayu",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "rosaria",
+    "name": "Rosaria",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "yanfei",
+    "name": "Yanfei",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "xinyan",
+    "name": "Xinyan",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "kujou_sara",
+    "name": "Kujou Sara",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "gorou",
+    "name": "Gorou",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "thoma",
+    "name": "Thoma",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "yun_jin",
+    "name": "Yun Jin",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "heizou",
+    "name": "Shikanoin Heizou",
+    "rarity": 4,
+    "kind": "character",
+    "aliases": [
+      "heizou"
+    ]
+  },
+  {
+    "id": "kuki_shinobu",
+    "name": "Kuki Shinobu",
+    "rarity": 4,
+    "kind": "character",
+    "aliases": [
+      "shinobu"
+    ]
+  },
+  {
+    "id": "collei",
+    "name": "Collei",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "dori",
+    "name": "Dori",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "candace",
+    "name": "Candace",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "layla",
+    "name": "Layla",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "faruzan",
+    "name": "Faruzan",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "yaoyao",
+    "name": "Yaoyao",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "kaveh",
+    "name": "Kaveh",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "kirara",
+    "name": "Kirara",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "lynette",
+    "name": "Lynette",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "freminet",
+    "name": "Freminet",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "chevreuse",
+    "name": "Chevreuse",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "sethos",
+    "name": "Sethos",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "kachina",
+    "name": "Kachina",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "ororon",
+    "name": "Ororon",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "lan_yan",
+    "name": "Lan Yan",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "aquila_favonia",
+    "name": "Aquila Favonia",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "skyward_blade",
+    "name": "Skyward Blade",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "skyward_pride",
+    "name": "Skyward Pride",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "wolfs_gravestone",
+    "name": "Wolf's Gravestone",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "skyward_harp",
+    "name": "Skyward Harp",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "amos_bow",
+    "name": "Amos' Bow",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "skyward_atlas",
+    "name": "Skyward Atlas",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "lost_prayer",
+    "name": "Lost Prayer to the Sacred Winds",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "skyward_spine",
+    "name": "Skyward Spine",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "pjws",
+    "name": "Primordial Jade Winged-Spear",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "the_unforged",
+    "name": "The Unforged",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "staff_of_homa",
+    "name": "Staff of Homa",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "engulfing_lightning",
+    "name": "Engulfing Lightning",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "mistsplitter",
+    "name": "Mistsplitter Reforged",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "elegy_for_the_end",
+    "name": "Elegy for the End",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "thundering_pulse",
+    "name": "Thundering Pulse",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "polar_star",
+    "name": "Polar Star",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "aqua_simulacra",
+    "name": "Aqua Simulacra",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "a_thousand_floating_dreams",
+    "name": "A Thousand Floating Dreams",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "tulaytullah",
+    "name": "Tulaytullah's Remembrance",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "splendor_of_tranquil_waters",
+    "name": "Splendor of Tranquil Waters",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "crane_relived",
+    "name": "Crane's Echoing Call",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "absolution",
+    "name": "Absolution",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "escoffier",
+    "name": "Escoffier",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "skirk",
+    "name": "Skirk",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "mizuki",
+    "name": "Yumemizuki Mizuki",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "mizuki"
+    ]
+  },
+  {
+    "id": "ineffa",
+    "name": "Ineffa",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "flins",
+    "name": "Flins",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "nefer",
+    "name": "Nefer",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "lauma",
+    "name": "Lauma",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "columbina",
+    "name": "Columbina",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "durin",
+    "name": "Durin",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "varka",
+    "name": "Varka",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "zibai",
+    "name": "Zibai",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "linnea",
+    "name": "Linnea",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "nicole",
+    "name": "Nicole",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "nicole reeyn"
+    ]
+  },
+  {
+    "id": "lohen",
+    "name": "Lohen",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "sandrone",
+    "name": "Sandrone",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "dahlia",
+    "name": "Dahlia",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "iansan",
+    "name": "Iansan",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "ifa",
+    "name": "Ifa",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "prune",
+    "name": "Prune",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "jahoda",
+    "name": "Jahoda",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "aino",
+    "name": "Aino",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "illuga",
+    "name": "Illuga",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "cool_steel",
+    "name": "Cool Steel",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "冷刃",
+      "冷刃",
+      "冷刃",
+      "차가운 칼날",
+      "Холодное лезвие"
+    ]
+  },
+  {
+    "id": "harbinger_of_dawn",
+    "name": "Harbinger of Dawn",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "黎明神剑",
+      "黎明神劍",
+      "黎明の神剣",
+      "여명신검",
+      "Предвестник зари"
+    ]
+  },
+  {
+    "id": "skyrider_sword",
+    "name": "Skyrider Sword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "飞天御剑",
+      "飛天御劍",
+      "飛天御剣",
+      "비천어검",
+      "Меч небесного всадника"
+    ]
+  },
+  {
+    "id": "travelers_handy_sword",
+    "name": "Traveler's Handy Sword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "旅行剑",
+      "旅行劍",
+      "旅道の剣",
+      "여행자의 검",
+      "Меч путешественника"
+    ]
+  },
+  {
+    "id": "dark_iron_sword",
+    "name": "Dark Iron Sword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "暗铁剑",
+      "暗鐵劍",
+      "暗鉄剣",
+      "암철검",
+      "Тёмный железный меч"
+    ]
+  },
+  {
+    "id": "debate_club",
+    "name": "Debate Club",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "以理服人",
+      "理屈責め",
+      "理屈責め",
+      "훌륭한 대화수단",
+      "Дубина переговоров"
+    ]
+  },
+  {
+    "id": "bloodtainted_greatsword",
+    "name": "Bloodtainted Greatsword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "沐浴龙血的剑",
+      "沐浴龍血的劍",
+      "龍血を浴びた剣",
+      "드래곤 블러드 소드",
+      "Меч драконьей крови"
+    ]
+  },
+  {
+    "id": "ferrous_shadow",
+    "name": "Ferrous Shadow",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "铁影阔剑",
+      "鐵影闊劍",
+      "鉄影段平",
+      "강철의 그림자",
+      "Металлическая тень"
+    ]
+  },
+  {
+    "id": "white_iron_greatsword",
+    "name": "White Iron Greatsword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "白铁大剑",
+      "白鐵大劍",
+      "白鉄の大剣",
+      "백철 대검",
+      "Двуручный меч белого железа"
+    ]
+  },
+  {
+    "id": "black_tassel",
+    "name": "Black Tassel",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "黑缨枪",
+      "黑纓槍",
+      "黒纓槍",
+      "흑술창",
+      "Чёрная кисть"
+    ]
+  },
+  {
+    "id": "white_tassel",
+    "name": "White Tassel",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "白缨枪",
+      "白纓槍",
+      "白纓槍",
+      "백술창",
+      "Белая кисть"
+    ]
+  },
+  {
+    "id": "halberd",
+    "name": "Halberd",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "钺矛",
+      "鉞矛",
+      "鉾槍",
+      "미늘창",
+      "Алебарда"
+    ]
+  },
+  {
+    "id": "slingshot",
+    "name": "Slingshot",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "弹弓",
+      "彈弓",
+      "弾弓",
+      "탄궁",
+      "Рогатка"
+    ]
+  },
+  {
+    "id": "sharpshooters_oath",
+    "name": "Sharpshooter's Oath",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "神射手之誓",
+      "神射手之誓",
+      "シャープシューターの誓い",
+      "신궁의 서약",
+      "Клятва стрелка"
+    ]
+  },
+  {
+    "id": "raven_bow",
+    "name": "Raven Bow",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "鸦羽弓",
+      "鴉羽弓",
+      "鴉羽の弓",
+      "까마귀깃 활",
+      "Лук ворона"
+    ]
+  },
+  {
+    "id": "recurve_bow",
+    "name": "Recurve Bow",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "反曲弓",
+      "反曲弓",
+      "リカーブボウ",
+      "곡궁",
+      "Изогнутый лук"
+    ]
+  },
+  {
+    "id": "messenger",
+    "name": "Messenger",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "信使",
+      "信使",
+      "文使い",
+      "전령",
+      "Посыльный"
+    ]
+  },
+  {
+    "id": "magic_guide",
+    "name": "Magic Guide",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "魔导绪论",
+      "魔導緒論",
+      "魔導緒論",
+      "마도 서론",
+      "Руководство по магии"
+    ]
+  },
+  {
+    "id": "thrilling_tales",
+    "name": "Thrilling Tales of Dragon Slayers",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "讨龙英杰谭",
+      "討龍英傑譚",
+      "龍殺しの英傑譚",
+      "드래곤 슬레이어 영웅담",
+      "Эпос о драконоборцах"
+    ]
+  },
+  {
+    "id": "otherworldly_story",
+    "name": "Otherworldly Story",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "异世界行记",
+      "異世界行記",
+      "異世界旅行記",
+      "이세계 여행기",
+      "Потусторонняя история"
+    ]
+  },
+  {
+    "id": "emerald_orb",
+    "name": "Emerald Orb",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "翡玉法球",
+      "翡玉法球",
+      "翡玉法珠",
+      "비취 오브",
+      "Изумрудный шар"
+    ]
+  }
+]

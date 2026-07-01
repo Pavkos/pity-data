@@ -1,0 +1,146 @@
+[
+  {
+    "id": "gi-2026-07-67-p1-sandrone",
+    "gameRaw": "genshin",
+    "bannerTypeRaw": "character",
+    "featured": "Sandrone",
+    "startsAt": "2026-07-01T10:00:00Z",
+    "endsAt": "2026-07-21T17:59:00Z"
+  },
+  {
+    "id": "gi-2026-07-67-p1-citlali",
+    "gameRaw": "genshin",
+    "bannerTypeRaw": "character",
+    "featured": "Citlali",
+    "startsAt": "2026-07-01T10:00:00Z",
+    "endsAt": "2026-07-21T17:59:00Z"
+  },
+  {
+    "id": "gi-2026-07-67-p1-weapon",
+    "gameRaw": "genshin",
+    "bannerTypeRaw": "weapon",
+    "featured": "Epitome Invocation",
+    "startsAt": "2026-07-01T10:00:00Z",
+    "endsAt": "2026-07-21T17:59:00Z"
+  },
+  {
+    "id": "gi-2026-07-67-p2-columbina",
+    "gameRaw": "genshin",
+    "bannerTypeRaw": "character",
+    "featured": "Columbina",
+    "startsAt": "2026-07-21T18:00:00Z",
+    "endsAt": "2026-08-11T17:59:00Z"
+  },
+  {
+    "id": "gi-2026-07-67-p2-raiden",
+    "gameRaw": "genshin",
+    "bannerTypeRaw": "character",
+    "featured": "Raiden Shogun",
+    "startsAt": "2026-07-21T18:00:00Z",
+    "endsAt": "2026-08-11T17:59:00Z"
+  },
+  {
+    "id": "gi-2026-07-67-p2-weapon",
+    "gameRaw": "genshin",
+    "bannerTypeRaw": "weapon",
+    "featured": "Epitome Invocation",
+    "startsAt": "2026-07-21T18:00:00Z",
+    "endsAt": "2026-08-11T17:59:00Z"
+  },
+  {
+    "id": "hsr-2026-06-43-p2-phainon",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "character",
+    "featured": "Phainon",
+    "startsAt": "2026-06-24T17:00:00Z",
+    "endsAt": "2026-07-14T16:59:00Z"
+  },
+  {
+    "id": "hsr-2026-06-43-p2-cyrene",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "character",
+    "featured": "Cyrene",
+    "startsAt": "2026-06-24T17:00:00Z",
+    "endsAt": "2026-07-14T16:59:00Z"
+  },
+  {
+    "id": "hsr-2026-06-43-p2-lightcone",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "weapon",
+    "featured": "Thus Burns the Dawn, This Love, Forever",
+    "startsAt": "2026-06-24T17:00:00Z",
+    "endsAt": "2026-07-14T16:59:00Z"
+  },
+  {
+    "id": "zzz-2026-06-30-p1-velina",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "character",
+    "featured": "Velina",
+    "startsAt": "2026-06-17T06:00:00Z",
+    "endsAt": "2026-07-08T03:59:00Z"
+  },
+  {
+    "id": "zzz-2026-06-30-p1-ye-shunguang",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "character",
+    "featured": "Ye Shunguang",
+    "startsAt": "2026-06-17T06:00:00Z",
+    "endsAt": "2026-07-08T03:59:00Z"
+  },
+  {
+    "id": "zzz-2026-07-30-p2-norma",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "character",
+    "featured": "Norma",
+    "startsAt": "2026-07-08T06:00:00Z",
+    "endsAt": "2026-07-28T03:59:00Z"
+  },
+  {
+    "id": "zzz-2026-07-30-p2-sunna",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "character",
+    "featured": "Sunna",
+    "startsAt": "2026-07-08T06:00:00Z",
+    "endsAt": "2026-07-28T03:59:00Z"
+  },
+  {
+    "id": "wuwa-2026-06-34-rebecca",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "character",
+    "featured": "Rebecca",
+    "startsAt": "2026-06-09T03:00:00Z",
+    "endsAt": "2026-07-09T03:59:00Z"
+  },
+  {
+    "id": "wuwa-2026-06-34-lucy",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "character",
+    "featured": "Lucy",
+    "startsAt": "2026-06-08T03:00:00Z",
+    "endsAt": "2026-07-09T03:59:00Z"
+  },
+  {
+    "id": "wuwa-2026-06-34-lucilla",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "character",
+    "featured": "Lucilla",
+    "startsAt": "2026-06-13T03:00:00Z",
+    "endsAt": "2026-07-09T03:59:00Z"
+  },
+  {
+    "id": "wuwa-2026-06-34-cartethyia",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "character",
+    "featured": "Cartethyia",
+    "startsAt": "2026-06-18T03:00:00Z",
+    "endsAt": "2026-07-09T03:59:00Z"
+  },
+  {
+    "id": "wuwa-2026-06-34-weapon",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "weapon",
+    "featured": "Skull Thrasher, Spectral Trigger, Freeze Frame, Defier's Thorn",
+    "startsAt": "2026-06-09T03:00:00Z",
+    "endsAt": "2026-07-09T03:59:00Z"
+  }
+]

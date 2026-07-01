@@ -1,0 +1,629 @@
+[
+  {
+    "id": "calcharo",
+    "name": "Calcharo",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "卡卡罗",
+      "卡卡羅",
+      "カカロ",
+      "칼카로"
+    ]
+  },
+  {
+    "id": "encore",
+    "name": "Encore",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "安可",
+      "アンコ",
+      "앙코"
+    ]
+  },
+  {
+    "id": "jianxin",
+    "name": "Jianxin",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "鉴心",
+      "鑑心",
+      "カンシン",
+      "감심"
+    ]
+  },
+  {
+    "id": "lingyang",
+    "name": "Lingyang",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "凌阳",
+      "凌陽",
+      "リョウヨウ",
+      "능양"
+    ]
+  },
+  {
+    "id": "verina",
+    "name": "Verina",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "维里奈",
+      "維里奈",
+      "ヴェリーナ",
+      "베리나"
+    ]
+  },
+  {
+    "id": "jiyan",
+    "name": "Jiyan",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "yinlin",
+    "name": "Yinlin",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "jinhsi",
+    "name": "Jinhsi",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "jin hsi",
+      "今汐",
+      "キンセキ",
+      "금희"
+    ]
+  },
+  {
+    "id": "changli",
+    "name": "Changli",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "xiangli_yao",
+    "name": "Xiangli Yao",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "zhezhi",
+    "name": "Zhezhi",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "camellya",
+    "name": "Camellya",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "椿",
+      "ツバキ",
+      "춘"
+    ]
+  },
+  {
+    "id": "shorekeeper",
+    "name": "The Shorekeeper",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "shorekeeper",
+      "守岸人",
+      "쇼어키퍼"
+    ]
+  },
+  {
+    "id": "carlotta",
+    "name": "Carlotta",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "roccia",
+    "name": "Roccia",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "phoebe",
+    "name": "Phoebe",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "brant",
+    "name": "Brant",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "cantarella",
+    "name": "Cantarella",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "zani",
+    "name": "Zani",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "ciaccona",
+    "name": "Ciaccona",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "cartethyia",
+    "name": "Cartethyia",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "卡提希娅",
+      "卡提希婭",
+      "カルテシア",
+      "카르테시아"
+    ]
+  },
+  {
+    "id": "baizhi",
+    "name": "Baizhi",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "sanhua",
+    "name": "Sanhua",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "yangyang",
+    "name": "Yangyang",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "chixia",
+    "name": "Chixia",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "danjin",
+    "name": "Danjin",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "taoqi",
+    "name": "Taoqi",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "aalto",
+    "name": "Aalto",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "mortefi",
+    "name": "Mortefi",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "yuanwu",
+    "name": "Yuanwu",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true
+  },
+  {
+    "id": "lumi",
+    "name": "Lumi",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "youhu",
+    "name": "Youhu",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "emerald_of_genesis",
+    "name": "Emerald of Genesis",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "cosmic_ripples",
+    "name": "Cosmic Ripples",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "static_mist",
+    "name": "Static Mist",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "abyss_surges",
+    "name": "Abyss Surges",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "lustrous_razor",
+    "name": "Lustrous Razor",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": true
+  },
+  {
+    "id": "verdant_summit",
+    "name": "Verdant Summit",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "stringmaster",
+    "name": "Stringmaster",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "ages_of_harvest",
+    "name": "Ages of Harvest",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "blazing_brilliance",
+    "name": "Blazing Brilliance",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "phrolova",
+    "name": "Phrolova",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "lupa",
+    "name": "Lupa",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "augusta",
+    "name": "Augusta",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "iuno",
+    "name": "Iuno",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "galbrena",
+    "name": "Galbrena",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "qiuyuan",
+    "name": "Qiuyuan",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "lynae",
+    "name": "Lynae",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "sigrika",
+    "name": "Sigrika",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "hiyuki",
+    "name": "Hiyuki",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "denia",
+    "name": "Denia",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "chisa",
+    "name": "Chisa",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "lucilla",
+    "name": "Lucilla",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "lucy",
+    "name": "Lucy",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "lucy kushinada"
+    ]
+  },
+  {
+    "id": "rebecca",
+    "name": "Rebecca",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "training_sword",
+    "name": "Training Sword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "training_broadblade",
+    "name": "Training Broadblade",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "training_gauntlets",
+    "name": "Training Gauntlets",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "training_pistols",
+    "name": "Training Pistols",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "training_rectifier",
+    "name": "Training Rectifier",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "tyro_sword",
+    "name": "Tyro Sword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "tyro_broadblade",
+    "name": "Tyro Broadblade",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "tyro_gauntlets",
+    "name": "Tyro Gauntlets",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "tyro_pistols",
+    "name": "Tyro Pistols",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "tyro_rectifier",
+    "name": "Tyro Rectifier",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "sword_of_night",
+    "name": "Sword of Night",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "broadblade_of_night",
+    "name": "Broadblade of Night",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "gauntlets_of_night",
+    "name": "Gauntlets of Night",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "pistols_of_night",
+    "name": "Pistols of Night",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "rectifier_of_night",
+    "name": "Rectifier of Night",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "originite_type_i",
+    "name": "Originite: Type I",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Originite Type I"
+    ]
+  },
+  {
+    "id": "originite_type_ii",
+    "name": "Originite: Type II",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Originite Type II"
+    ]
+  },
+  {
+    "id": "originite_type_iii",
+    "name": "Originite: Type III",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Originite Type III"
+    ]
+  },
+  {
+    "id": "originite_type_iv",
+    "name": "Originite: Type IV",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Originite Type IV"
+    ]
+  },
+  {
+    "id": "originite_type_v",
+    "name": "Originite: Type V",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Originite Type V"
+    ]
+  },
+  {
+    "id": "guardian_sword",
+    "name": "Guardian Sword",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "guardian_broadblade",
+    "name": "Guardian Broadblade",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "guardian_gauntlets",
+    "name": "Guardian Gauntlets",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "guardian_pistols",
+    "name": "Guardian Pistols",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  },
+  {
+    "id": "guardian_rectifier",
+    "name": "Guardian Rectifier",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": []
+  }
+]

@@ -1,0 +1,600 @@
+[
+  {
+    "id": "soldier_11",
+    "name": "Soldier 11",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "11号",
+      "11號",
+      "11号",
+      "11호",
+      "Солдат 11"
+    ]
+  },
+  {
+    "id": "koleda",
+    "name": "Koleda",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "koleda belobog",
+      "珂蕾妲",
+      "コレダ",
+      "콜레다",
+      "Коледа"
+    ]
+  },
+  {
+    "id": "nekomata",
+    "name": "Nekomata",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "nekomiya mana",
+      "猫又",
+      "네코마타",
+      "Некомата"
+    ]
+  },
+  {
+    "id": "grace",
+    "name": "Grace Howard",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "grace",
+      "格莉丝",
+      "格莉絲",
+      "グレース",
+      "그레이스",
+      "Грейс"
+    ]
+  },
+  {
+    "id": "rina",
+    "name": "Rina",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "alexandrina",
+      "alexandrina sebastiane",
+      "丽娜",
+      "麗娜",
+      "リナ",
+      "리나",
+      "Рина"
+    ]
+  },
+  {
+    "id": "lycaon",
+    "name": "Lycaon",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "von lycaon",
+      "莱卡恩",
+      "萊卡恩",
+      "ライカン",
+      "라이카온",
+      "Лайкаон"
+    ]
+  },
+  {
+    "id": "zhu_yuan",
+    "name": "Zhu Yuan",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "朱鸢",
+      "朱鳶",
+      "ジュー・ユエン",
+      "주원",
+      "Чжу Юань"
+    ]
+  },
+  {
+    "id": "qingyi",
+    "name": "Qingyi",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "jane_doe",
+    "name": "Jane Doe",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "jane"
+    ]
+  },
+  {
+    "id": "ellen",
+    "name": "Ellen Joe",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "ellen",
+      "艾莲",
+      "艾蓮",
+      "エレン",
+      "엘렌",
+      "Эллен"
+    ]
+  },
+  {
+    "id": "burnice",
+    "name": "Burnice",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "burnice white"
+    ]
+  },
+  {
+    "id": "caesar",
+    "name": "Caesar",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "caesar king"
+    ]
+  },
+  {
+    "id": "yanagi",
+    "name": "Yanagi",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "tsukishiro yanagi"
+    ]
+  },
+  {
+    "id": "miyabi",
+    "name": "Hoshimi Miyabi",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "miyabi",
+      "雅",
+      "미야비",
+      "Мияби"
+    ]
+  },
+  {
+    "id": "harumasa",
+    "name": "Harumasa",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "asaba harumasa"
+    ]
+  },
+  {
+    "id": "evelyn",
+    "name": "Evelyn",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "evelyn chevalier"
+    ]
+  },
+  {
+    "id": "astra_yao",
+    "name": "Astra Yao",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "astra"
+    ]
+  },
+  {
+    "id": "pulchra",
+    "name": "Pulchra",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "trigger",
+    "name": "Trigger",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "vivian",
+    "name": "Vivian",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "hugo",
+    "name": "Hugo",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "lighter",
+    "name": "Lighter",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "anby",
+    "name": "Anby",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "anby demara"
+    ]
+  },
+  {
+    "id": "nicole",
+    "name": "Nicole",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "nicole demara"
+    ]
+  },
+  {
+    "id": "billy",
+    "name": "Billy",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "billy kid"
+    ]
+  },
+  {
+    "id": "corin",
+    "name": "Corin",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "corin wickes"
+    ]
+  },
+  {
+    "id": "ben",
+    "name": "Ben",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "ben bigger"
+    ]
+  },
+  {
+    "id": "anton",
+    "name": "Anton",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": true,
+    "aliases": [
+      "anton ivanov"
+    ]
+  },
+  {
+    "id": "soukaku",
+    "name": "Soukaku",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "lucy",
+    "name": "Lucy",
+    "rarity": 4,
+    "kind": "character",
+    "aliases": [
+      "luciana"
+    ]
+  },
+  {
+    "id": "piper",
+    "name": "Piper",
+    "rarity": 4,
+    "kind": "character",
+    "aliases": [
+      "piper wheel"
+    ]
+  },
+  {
+    "id": "seth",
+    "name": "Seth",
+    "rarity": 4,
+    "kind": "character",
+    "aliases": [
+      "seth lowell"
+    ]
+  },
+  {
+    "id": "yuzuha",
+    "name": "Yuzuha",
+    "rarity": 4,
+    "kind": "character"
+  },
+  {
+    "id": "steel_cushion",
+    "name": "The Brimstone",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "riot_suppressor",
+    "name": "Riot Suppressor Mark VI",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "deep_sea_visitor",
+    "name": "Deep Sea Visitor",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "weeping_cradle",
+    "name": "Weeping Cradle",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "fusion_compiler",
+    "name": "Fusion Compiler",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "the_restrained",
+    "name": "The Restrained",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "alice",
+    "name": "Alice",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "alice thymefield"
+    ]
+  },
+  {
+    "id": "seed",
+    "name": "Seed",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "orphie",
+    "name": "Orphie & Magus",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "orphie",
+      "magus",
+      "orphie and magus"
+    ]
+  },
+  {
+    "id": "lucia_zzz",
+    "name": "Lucia",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "lucia"
+    ]
+  },
+  {
+    "id": "yidhari",
+    "name": "Yidhari",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "dialyn",
+    "name": "Dialyn",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "banyue",
+    "name": "Banyue",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "aria",
+    "name": "Aria",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "nangong_yu",
+    "name": "Nangong Yu",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "nangongyu"
+    ]
+  },
+  {
+    "id": "cissia",
+    "name": "Cissia",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "starlight_billy",
+    "name": "Starlight Billy",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "velina",
+    "name": "Velina",
+    "rarity": 5,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "pan_yinhu",
+    "name": "Pan Yinhu",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false,
+    "aliases": [
+      "panyinhu"
+    ]
+  },
+  {
+    "id": "manato",
+    "name": "Manato",
+    "rarity": 4,
+    "kind": "character",
+    "isStandard": false
+  },
+  {
+    "id": "lunar_pleniluna",
+    "name": "[Lunar] Pleniluna",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Lunar Pleniluna",
+      "Pleniluna"
+    ]
+  },
+  {
+    "id": "lunar_noviluna",
+    "name": "[Lunar] Noviluna",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Lunar Noviluna",
+      "Noviluna"
+    ]
+  },
+  {
+    "id": "lunar_decrescent",
+    "name": "[Lunar] Decrescent",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Lunar Decrescent",
+      "Decrescent"
+    ]
+  },
+  {
+    "id": "reverb_mark_i",
+    "name": "[Reverb] Mark I",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Reverb Mark I"
+    ]
+  },
+  {
+    "id": "reverb_mark_ii",
+    "name": "[Reverb] Mark II",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Reverb Mark II"
+    ]
+  },
+  {
+    "id": "reverb_mark_iii",
+    "name": "[Reverb] Mark III",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Reverb Mark III"
+    ]
+  },
+  {
+    "id": "vortex_revolver",
+    "name": "[Vortex] Revolver",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Vortex Revolver"
+    ]
+  },
+  {
+    "id": "vortex_arrow",
+    "name": "[Vortex] Arrow",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Vortex Arrow"
+    ]
+  },
+  {
+    "id": "vortex_hatchet",
+    "name": "[Vortex] Hatchet",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Vortex Hatchet"
+    ]
+  },
+  {
+    "id": "magnetic_storm_alpha",
+    "name": "[Magnetic Storm] Alpha",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Magnetic Storm Alpha"
+    ]
+  },
+  {
+    "id": "magnetic_storm_bravo",
+    "name": "[Magnetic Storm] Bravo",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Magnetic Storm Bravo"
+    ]
+  },
+  {
+    "id": "magnetic_storm_charlie",
+    "name": "[Magnetic Storm] Charlie",
+    "rarity": 3,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "Magnetic Storm Charlie"
+    ]
+  }
+]
