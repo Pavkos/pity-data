@@ -1376,5 +1376,149 @@
       "비취 오브",
       "Изумрудный шар"
     ]
+  },
+  {
+    "id": "odette",
+    "name": "Odette",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "vesna",
+    "name": "Vesna",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "vodyanitsa",
+    "name": "Vodyanitsa",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "mitya",
+    "name": "Mitya",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "anastasya",
+    "name": "Anastasya",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "danica",
+    "name": "Danica",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "disaster_and_remorse",
+    "name": "Disaster and Remorse",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "a_thousand_blazing_suns",
+    "name": "A Thousand Blazing Suns",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "a_teaspoon_of_transcendence",
+    "name": "A Teaspoon of Transcendence",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "starcallers_watch",
+    "name": "Starcaller's Watch",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "nocturnes_curtain_call",
+    "name": "Nocturne's Curtain Call",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "whitelake_frostfeather",
+    "name": "Whitelake Frostfeather",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "crimson_moons_semblance",
+    "name": "Crimson Moon's Semblance",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "bloodsoaked_ruins",
+    "name": "Bloodsoaked Ruins",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "fractured_halo",
+    "name": "Fractured Halo",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "beyond_the_chrysalis",
+    "name": "Beyond the Chrysalis",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "hymn_of_the_maelstrom",
+    "name": "Hymn of the Maelstrom",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "azurelight",
+    "name": "Azurelight",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "symphonist_of_scents",
+    "name": "Symphonist of Scents",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "starsealed_edict",
+    "name": "Starsealed Edict",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "lightbearing_moonshard",
+    "name": "Lightbearing Moonshard",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "golden_frostbound_oath",
+    "name": "Golden Frostbound Oath",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "silverdawn",
+    "name": "Silverdawn",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "torrents_of_spring",
+    "name": "Torrents of Spring",
+    "rarity": 5,
+    "kind": "weapon"
   }
 ]

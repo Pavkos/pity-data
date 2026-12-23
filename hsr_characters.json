@@ -866,5 +866,80 @@
     "kind": "weapon",
     "isStandard": false,
     "aliases": []
+  },
+  {
+    "id": "aha",
+    "name": "Aha",
+    "rarity": 5,
+    "kind": "character",
+    "aliases": [
+      "aeon ★ aha"
+    ]
+  },
+  {
+    "id": "ellen",
+    "name": "Ellen",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "astra_yao",
+    "name": "Astra Yao",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "robin_summeretto",
+    "name": "Robin • Summeretto",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "aventurine_waveflair",
+    "name": "Aventurine • Waveflair",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "rin_tohsaka",
+    "name": "Rin Tohsaka",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "gilgamesh",
+    "name": "Gilgamesh",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "upon_the_first_echo_of_aha",
+    "name": "Upon the First Echo of \"Aha\"",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "no_shifts_on_rainy_days",
+    "name": "No Shifts on Rainy Days",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "shine_bright_like_her",
+    "name": "Shine Bright Like Her",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "rise_and_sing",
+    "name": "Rise and Sing",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "summer_rides_the_surf",
+    "name": "Summer Rides the Surf",
+    "rarity": 5,
+    "kind": "weapon"
   }
 ]

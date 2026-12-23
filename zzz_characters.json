@@ -596,5 +596,65 @@
     "aliases": [
       "Magnetic Storm Charlie"
     ]
+  },
+  {
+    "id": "sunbringer",
+    "name": "Sunbringer",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "robin",
+    "name": "Robin",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "kafka",
+    "name": "Kafka",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "severian",
+    "name": "Severian",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "norma",
+    "name": "Norma",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "remielle_dan",
+    "name": "Remielle Dan",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "dragonfire_mirage",
+    "name": "Dragonfire Mirage",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "iridescent_starsong",
+    "name": "Iridescent Starsong",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "incarcerating_grip",
+    "name": "Incarcerating Grip",
+    "rarity": 5,
+    "kind": "weapon"
   }
 ]

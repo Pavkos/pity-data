@@ -1,146 +1,162 @@
 [
   {
-    "id": "gi-2026-07-67-p1-sandrone",
+    "id": "gi-2026-11-24-character",
     "gameRaw": "genshin",
     "bannerTypeRaw": "character",
-    "featured": "Sandrone",
-    "startsAt": "2026-07-01T10:00:00Z",
-    "endsAt": "2026-07-21T17:59:00Z"
+    "featured": "Zibai, Linnea",
+    "startsAt": "2026-11-24T17:00:00Z",
+    "startsServer": "2026-11-24T18:00:00",
+    "endsAt": "2026-12-15T13:59:59Z",
+    "endsServer": "2026-12-15T14:59:59",
+    "source": "paimon.moe"
   },
   {
-    "id": "gi-2026-07-67-p1-citlali",
-    "gameRaw": "genshin",
-    "bannerTypeRaw": "character",
-    "featured": "Citlali",
-    "startsAt": "2026-07-01T10:00:00Z",
-    "endsAt": "2026-07-21T17:59:00Z"
-  },
-  {
-    "id": "gi-2026-07-67-p1-weapon",
+    "id": "gi-2026-11-24-weapon",
     "gameRaw": "genshin",
     "bannerTypeRaw": "weapon",
-    "featured": "Epitome Invocation",
-    "startsAt": "2026-07-01T10:00:00Z",
-    "endsAt": "2026-07-21T17:59:00Z"
+    "featured": "Lightbearing Moonshard, Golden Frostbound Oath",
+    "startsAt": "2026-11-24T17:00:00Z",
+    "startsServer": "2026-11-24T18:00:00",
+    "endsAt": "2026-12-15T13:59:59Z",
+    "endsServer": "2026-12-15T14:59:59",
+    "source": "paimon.moe"
   },
   {
-    "id": "gi-2026-07-67-p2-columbina",
+    "id": "gi-2026-12-16-character",
     "gameRaw": "genshin",
     "bannerTypeRaw": "character",
-    "featured": "Columbina",
-    "startsAt": "2026-07-21T18:00:00Z",
-    "endsAt": "2026-08-11T17:59:00Z"
+    "featured": "Anastasya, Danica",
+    "startsAt": "2026-12-16T03:00:00Z",
+    "endsAt": "2027-01-05T16:59:59Z",
+    "endsServer": "2027-01-05T17:59:59",
+    "source": "paimon.moe"
   },
   {
-    "id": "gi-2026-07-67-p2-raiden",
-    "gameRaw": "genshin",
-    "bannerTypeRaw": "character",
-    "featured": "Raiden Shogun",
-    "startsAt": "2026-07-21T18:00:00Z",
-    "endsAt": "2026-08-11T17:59:00Z"
-  },
-  {
-    "id": "gi-2026-07-67-p2-weapon",
+    "id": "gi-2026-12-16-weapon",
     "gameRaw": "genshin",
     "bannerTypeRaw": "weapon",
-    "featured": "Epitome Invocation",
-    "startsAt": "2026-07-21T18:00:00Z",
-    "endsAt": "2026-08-11T17:59:00Z"
+    "featured": "Silverdawn, Torrents of Spring",
+    "startsAt": "2026-12-16T03:00:00Z",
+    "endsAt": "2027-01-05T16:59:59Z",
+    "endsServer": "2027-01-05T17:59:59",
+    "source": "paimon.moe"
   },
   {
-    "id": "hsr-2026-06-43-p2-phainon",
+    "id": "hsr-2026-12-48-collab",
     "gameRaw": "star_rail",
     "bannerTypeRaw": "character",
-    "featured": "Phainon",
-    "startsAt": "2026-06-24T17:00:00Z",
-    "endsAt": "2026-07-14T16:59:00Z"
+    "featured": "Ellen, Astra Yao",
+    "startsAt": "2026-12-23T03:00:00Z",
+    "endsAt": "2027-01-31T19:59:00Z",
+    "source": "https://timesaver.gg/blog/hsr-banner-schedule"
   },
   {
-    "id": "hsr-2026-06-43-p2-cyrene",
-    "gameRaw": "star_rail",
-    "bannerTypeRaw": "character",
-    "featured": "Cyrene",
-    "startsAt": "2026-06-24T17:00:00Z",
-    "endsAt": "2026-07-14T16:59:00Z"
-  },
-  {
-    "id": "hsr-2026-06-43-p2-lightcone",
+    "id": "hsr-2026-12-48-collab-lc",
     "gameRaw": "star_rail",
     "bannerTypeRaw": "weapon",
-    "featured": "Thus Burns the Dawn, This Love, Forever",
-    "startsAt": "2026-06-24T17:00:00Z",
-    "endsAt": "2026-07-14T16:59:00Z"
+    "featured": "No Shifts on Rainy Days, Shine Bright Like Her",
+    "startsAt": "2026-12-23T03:00:00Z",
+    "endsAt": "2027-01-31T19:59:00Z",
+    "source": "https://timesaver.gg/blog/hsr-banner-schedule"
   },
   {
-    "id": "zzz-2026-06-30-p1-velina",
+    "id": "hsr-2026-12-48-p1",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "character",
+    "featured": "Robin • Summeretto",
+    "startsAt": "2026-12-23T03:00:00Z",
+    "endsAt": "2027-01-13T10:59:00Z",
+    "endsServer": "2027-01-13T11:59:00",
+    "source": "https://timesaver.gg/blog/hsr-banner-schedule"
+  },
+  {
+    "id": "hsr-2026-12-48-p1-lc",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "weapon",
+    "featured": "Rise and Sing",
+    "startsAt": "2026-12-23T03:00:00Z",
+    "endsAt": "2027-01-13T10:59:00Z",
+    "endsServer": "2027-01-13T11:59:00",
+    "source": "https://timesaver.gg/blog/hsr-banner-schedule"
+  },
+  {
+    "id": "hsr-2027-01-48-p2",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "character",
+    "featured": "Aventurine • Waveflair",
+    "startsAt": "2027-01-13T11:00:00Z",
+    "startsServer": "2027-01-13T12:00:00",
+    "endsAt": "2027-01-31T19:59:00Z",
+    "source": "https://timesaver.gg/blog/hsr-banner-schedule"
+  },
+  {
+    "id": "hsr-2027-01-48-p2-lc",
+    "gameRaw": "star_rail",
+    "bannerTypeRaw": "weapon",
+    "featured": "Summer Rides the Surf",
+    "startsAt": "2027-01-13T11:00:00Z",
+    "startsServer": "2027-01-13T12:00:00",
+    "endsAt": "2027-01-31T19:59:00Z",
+    "source": "https://timesaver.gg/blog/hsr-banner-schedule"
+  },
+  {
+    "id": "zzz-2026-12-34-p1",
     "gameRaw": "zzz",
     "bannerTypeRaw": "character",
-    "featured": "Velina",
-    "startsAt": "2026-06-17T06:00:00Z",
-    "endsAt": "2026-07-08T03:59:00Z"
+    "featured": "Sunbringer, Robin",
+    "startsAt": "2026-12-02T03:00:00Z",
+    "endsAt": "2027-01-12T13:59:00Z",
+    "endsServer": "2027-01-12T14:59:00",
+    "source": "https://www.icy-veins.com/zenless-zone-zero/current-banner"
   },
   {
-    "id": "zzz-2026-06-30-p1-ye-shunguang",
+    "id": "zzz-2026-12-34-p1-we",
     "gameRaw": "zzz",
-    "bannerTypeRaw": "character",
-    "featured": "Ye Shunguang",
-    "startsAt": "2026-06-17T06:00:00Z",
-    "endsAt": "2026-07-08T03:59:00Z"
+    "bannerTypeRaw": "weapon",
+    "featured": "Dragonfire Mirage, Iridescent Starsong",
+    "startsAt": "2026-12-02T03:00:00Z",
+    "endsAt": "2027-01-12T13:59:00Z",
+    "endsServer": "2027-01-12T14:59:00",
+    "source": "https://www.icy-veins.com/zenless-zone-zero/current-banner"
   },
   {
-    "id": "zzz-2026-07-30-p2-norma",
-    "gameRaw": "zzz",
-    "bannerTypeRaw": "character",
-    "featured": "Norma",
-    "startsAt": "2026-07-08T06:00:00Z",
-    "endsAt": "2026-07-28T03:59:00Z"
-  },
-  {
-    "id": "zzz-2026-07-30-p2-sunna",
-    "gameRaw": "zzz",
-    "bannerTypeRaw": "character",
-    "featured": "Sunna",
-    "startsAt": "2026-07-08T06:00:00Z",
-    "endsAt": "2026-07-28T03:59:00Z"
-  },
-  {
-    "id": "wuwa-2026-06-34-rebecca",
+    "id": "ww-2026-12-40-collab",
     "gameRaw": "wuthering_waves",
     "bannerTypeRaw": "character",
-    "featured": "Rebecca",
-    "startsAt": "2026-06-09T03:00:00Z",
-    "endsAt": "2026-07-09T03:59:00Z"
+    "featured": "Lucy, Rebecca",
+    "startsAt": "2026-12-22T03:00:00Z",
+    "endsAt": "2027-02-01T08:59:00Z",
+    "endsServer": "2027-02-01T09:59:00",
+    "source": "https://www.prydwen.gg/wuthering-waves/banners"
   },
   {
-    "id": "wuwa-2026-06-34-lucy",
-    "gameRaw": "wuthering_waves",
-    "bannerTypeRaw": "character",
-    "featured": "Lucy",
-    "startsAt": "2026-06-08T03:00:00Z",
-    "endsAt": "2026-07-09T03:59:00Z"
-  },
-  {
-    "id": "wuwa-2026-06-34-lucilla",
-    "gameRaw": "wuthering_waves",
-    "bannerTypeRaw": "character",
-    "featured": "Lucilla",
-    "startsAt": "2026-06-13T03:00:00Z",
-    "endsAt": "2026-07-09T03:59:00Z"
-  },
-  {
-    "id": "wuwa-2026-06-34-cartethyia",
-    "gameRaw": "wuthering_waves",
-    "bannerTypeRaw": "character",
-    "featured": "Cartethyia",
-    "startsAt": "2026-06-18T03:00:00Z",
-    "endsAt": "2026-07-09T03:59:00Z"
-  },
-  {
-    "id": "wuwa-2026-06-34-weapon",
+    "id": "ww-2026-12-40-collab-we",
     "gameRaw": "wuthering_waves",
     "bannerTypeRaw": "weapon",
-    "featured": "Skull Thrasher, Spectral Trigger, Freeze Frame, Defier's Thorn",
-    "startsAt": "2026-06-09T03:00:00Z",
-    "endsAt": "2026-07-09T03:59:00Z"
+    "featured": "Spectral Trigger, Skull Thrasher",
+    "startsAt": "2026-12-22T03:00:00Z",
+    "endsAt": "2027-02-01T08:59:00Z",
+    "endsServer": "2027-02-01T09:59:00",
+    "source": "https://www.prydwen.gg/wuthering-waves/banners"
+  },
+  {
+    "id": "ww-2026-12-40-p1",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "character",
+    "featured": "Anna, Aemeath, Mornye",
+    "startsAt": "2026-12-22T03:00:00Z",
+    "endsAt": "2027-01-14T08:59:00Z",
+    "endsServer": "2027-01-14T09:59:00",
+    "source": "https://www.prydwen.gg/wuthering-waves/banners"
+  },
+  {
+    "id": "ww-2026-12-40-p1-we",
+    "gameRaw": "wuthering_waves",
+    "bannerTypeRaw": "weapon",
+    "featured": "Nightmare's Desire, Everbright Polestar, Starfield Calibrator",
+    "startsAt": "2026-12-22T03:00:00Z",
+    "endsAt": "2027-01-14T08:59:00Z",
+    "endsServer": "2027-01-14T09:59:00",
+    "source": "https://www.prydwen.gg/wuthering-waves/banners"
   }
 ]

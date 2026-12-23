@@ -625,5 +625,35 @@
     "kind": "weapon",
     "isStandard": false,
     "aliases": []
+  },
+  {
+    "id": "anna",
+    "name": "Anna",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "yangyang_xuanling",
+    "name": "Yangyang: Xuanling",
+    "rarity": 5,
+    "kind": "character"
+  },
+  {
+    "id": "nightmare_s_desire",
+    "name": "Nightmare's Desire",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "skull_thrasher",
+    "name": "Skull Thrasher",
+    "rarity": 5,
+    "kind": "weapon"
+  },
+  {
+    "id": "spectral_trigger",
+    "name": "Spectral Trigger",
+    "rarity": 5,
+    "kind": "weapon"
   }
 ]
