@@ -107,7 +107,7 @@
     "startsAt": "2026-12-02T03:00:00Z",
     "endsAt": "2027-01-12T13:59:00Z",
     "endsServer": "2027-01-12T14:59:00",
-    "source": "https://www.icy-veins.com/zenless-zone-zero/current-banner"
+    "source": "https://zenless.hoyoverse.com/en-us/news/167503"
   },
   {
     "id": "zzz-2026-12-34-p1-we",
@@ -117,7 +117,51 @@
     "startsAt": "2026-12-02T03:00:00Z",
     "endsAt": "2027-01-12T13:59:00Z",
     "endsServer": "2027-01-12T14:59:00",
-    "source": "https://www.icy-veins.com/zenless-zone-zero/current-banner"
+    "source": "https://zenless.hoyoverse.com/en-us/news/167503"
+  },
+  {
+    "id": "zzz-2027-01-34-kafka",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "character",
+    "featured": "Kafka",
+    "startsAt": "2027-01-01T11:00:00Z",
+    "startsServer": "2027-01-01T12:00:00",
+    "endsAt": "2027-01-21T13:59:00Z",
+    "endsServer": "2027-01-21T14:59:00",
+    "source": "https://www.hoyolab.com/article/47507255"
+  },
+  {
+    "id": "zzz-2027-01-34-kafka-we",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "weapon",
+    "featured": "Requiem Araneae",
+    "startsAt": "2027-01-01T11:00:00Z",
+    "startsServer": "2027-01-01T12:00:00",
+    "endsAt": "2027-01-21T13:59:00Z",
+    "endsServer": "2027-01-21T14:59:00",
+    "source": "https://www.hoyolab.com/article/47507255"
+  },
+  {
+    "id": "zzz-2027-01-34-alice",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "character",
+    "featured": "Alice",
+    "startsAt": "2027-01-01T11:00:00Z",
+    "startsServer": "2027-01-01T12:00:00",
+    "endsAt": "2027-01-12T13:59:00Z",
+    "endsServer": "2027-01-12T14:59:00",
+    "source": "https://www.hoyolab.com/article/47507255"
+  },
+  {
+    "id": "zzz-2027-01-34-alice-we",
+    "gameRaw": "zzz",
+    "bannerTypeRaw": "weapon",
+    "featured": "Practiced Perfection",
+    "startsAt": "2027-01-01T11:00:00Z",
+    "startsServer": "2027-01-01T12:00:00",
+    "endsAt": "2027-01-12T13:59:00Z",
+    "endsServer": "2027-01-12T14:59:00",
+    "source": "https://www.hoyolab.com/article/47507255"
   },
   {
     "id": "ww-2026-12-40-collab",

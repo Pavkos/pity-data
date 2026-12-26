@@ -366,7 +366,9 @@
     "kind": "character",
     "isStandard": false,
     "aliases": [
-      "alice thymefield"
+      "alice thymefield",
+      "アリス",
+      "алиса"
     ]
   },
   {
@@ -613,7 +615,11 @@
     "id": "kafka",
     "name": "Kafka",
     "rarity": 5,
-    "kind": "character"
+    "kind": "character",
+    "aliases": [
+      "カフカ",
+      "кафка"
+    ]
   },
   {
     "id": "severian",
@@ -656,5 +662,27 @@
     "name": "Incarcerating Grip",
     "rarity": 5,
     "kind": "weapon"
+  },
+  {
+    "id": "requiem_araneae",
+    "name": "Requiem Araneae",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "蜘蛛の遺せる楽章",
+      "реквием прядильщика"
+    ]
+  },
+  {
+    "id": "practiced_perfection",
+    "name": "Practiced Perfection",
+    "rarity": 5,
+    "kind": "weapon",
+    "isStandard": false,
+    "aliases": [
+      "十面百錬の星",
+      "всесторонняя отточенность"
+    ]
   }
 ]
